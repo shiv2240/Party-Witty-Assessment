@@ -1,0 +1,59 @@
+.app-container {
+  display: flex;
+  min-height: 100vh;
+  position: relative;
+  overflow: hidden; /* For background shapes */
+}
+
+.main-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  z-index: 10; /* Above background shapes, beside sidebar */
+  overflow-y: auto;
+  height: 100vh;
+}
+
+/* Background Shapes Component styles */
+.bg-shapes-container {
+  position: fixed;
+  width: 100vw;
+  height: 100vh;
+  left: 0;
+  top: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.bg-ellipse {
+  position: absolute;
+  border-radius: 50%;
+  opacity: 0.5;
+  filter: blur(225px);
+}
+
+.ellipse-primary {
+  width: 432px;
+  height: 428px;
+  left: -50px;
+  top: -243px;
+  background: var(--primary);
+}
+
+.ellipse-secondary {
+  width: 407px;
+  height: 417px;
+  left: 92px;
+  top: 510px;
+  background: var(--secondary);
+}
+
+.ellipse-accent {
+  width: 598px;
+  height: 577px;
+  left: 932px;
+  top: -45px;
+  background: rgba(207, 49, 172, 0.28);
+}

@@ -1,0 +1,73 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Lexend:wght@400;500;600;700&family=Manrope:wght@400;700&family=Urbanist:wght@500&display=swap');
+
+:root {
+  --primary: #7464E4;
+  --primary-gradient: linear-gradient(81.67deg, #C229C0 -0.79%, #FC4B6A 89.7%);
+  --secondary: #F6C656;
+  --accent: #CF31AC;
+  --success: #3CBD53;
+  --success-bg: rgba(60, 189, 83, 0.2);
+  --danger: #FF5C5C;
+  
+  --text-main: #4F4F4F;
+  --text-dark: #070707;
+  --text-light: #FFFFFF;
+  
+  --bg-main: #E4E4E4;
+  --glass-bg: rgba(255, 255, 255, 0.3);
+  --glass-border: rgba(255, 255, 255, 0.4);
+  
+  font-family: 'Lexend', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--bg-main);
+  color: var(--text-main);
+  overflow-x: hidden;
+}
+
+/* Glassmorphism utility */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.3);
+  backdrop-filter: blur(25px);
+  border-radius: 24px;
+}
+
+.glass-modal {
+  background: rgba(255, 255, 255, 0.77);
+  backdrop-filter: blur(50px);
+  border-radius: 24px;
+}
+
+/* Base button */
+.btn-primary {
+  background: var(--primary-gradient);
+  border-radius: 9999px;
+  color: white;
+  border: none;
+  padding: 14px 30px;
+  font-family: 'Lexend', sans-serif;
+  font-weight: 500;
+  font-size: 18px;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: transform 0.2s, opacity 0.2s;
+}
+
+.btn-primary:hover {
+  opacity: 0.9;
+  transform: scale(1.02);
+}
+
+/* Hidden scrollbar */
+::-webkit-scrollbar {
+  display: none;
+}
